@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "Abdulraqeb Al-Sarori", email = "a.alsarori@gmail.com" }
 ]
-requires-python = ">=3.10"
+requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.162.5",
     "pydantic>=2.14.4",
