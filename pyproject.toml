@@ -1,0 +1,41 @@
+[project]
+name = "mfg-copilot"
+version = "0.1.0"
+description = "Manufacturing knowledge copilot: RAG over equipment manuals and SOPs"
+readme = "README.md"
+authors = [
+    { name = "Abdulraqeb Al-Sarori", email = "a.alsarori@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.162.5",
+    "pydantic>=2.14.4",
+]
+
+[project.scripts]
+mfg-copilot = "mfg_copilot:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+# E/F = basic errors, I = import sorting, B = likely bugs, UP = modern Python syntax
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+strict = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
