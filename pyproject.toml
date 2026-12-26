@@ -8,9 +8,10 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
-    "fastapi>=0.162.5",
+    "fastapi[standard]>=0.162.5",
     "psycopg[binary]>=3.3.10",
     "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
 ]
 
 [project.scripts]
@@ -22,6 +23,7 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "httpx>=0.29.0",
     "mypy>=2.5.0",
     "pytest>=9.2.0",
     "ruff>=0.17.8",
