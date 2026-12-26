@@ -17,7 +17,7 @@ class DocumentRepository(Protocol):
 
 
 class InMemoryDocumentRepository:
-    def __init__(self)-> None:
+    def __init__(self) -> None:
         self._docs: dict[UUID, Document] = {}
 
     def add(self, doc: Document) -> Document:
@@ -25,7 +25,7 @@ class InMemoryDocumentRepository:
         return doc
 
     def get(self, doc_id: UUID) -> Document | None:
-        return self._docs.get(doc_id)      # ✅ returns None if missing
+        return self._docs.get(doc_id)  # ✅ returns None if missing
 
     def list(
         self, skip: int, limit: int, doc_type: DocumentType | None = None
